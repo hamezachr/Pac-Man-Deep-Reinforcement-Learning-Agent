@@ -1,0 +1,16 @@
+
+*.pyc
+__pycache__/
+.venv/
+venv/
+*.log
+
+# Training artifacts
+runs/
+checkpoints/
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
