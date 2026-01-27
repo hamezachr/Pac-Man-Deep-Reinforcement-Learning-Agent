@@ -110,7 +110,7 @@ The build script is `build.sh` (Bash). On Windows, run it from Git Bash or WSL:
 - Cutscenes
 - 2 Player switch-off
 
-Contact me at shaunewilliams@gmail.com
+
 
 License
 -------
